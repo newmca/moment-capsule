@@ -1,0 +1,28 @@
+{
+  "name": "com.newmca.moment-capsule",
+  "version": "0.1.0",
+  "displayName": "Moment Capsule",
+  "description": "Press a key when something feels wrong and keep the last seconds of a play session as one folder a person or an agent can read: screen frames, a contact sheet, your own per-tick data and a note.",
+  "unity": "6000.0",
+  "license": "MIT",
+  "keywords": [
+    "capture",
+    "debugging",
+    "telemetry",
+    "playtest",
+    "agent",
+    "ai"
+  ],
+  "author": {
+    "name": "newmca",
+    "url": "https://github.com/newmca"
+  },
+  "dependencies": {},
+  "documentationUrl": "https://github.com/newmca/moment-capsule#readme",
+  "changelogUrl": "https://github.com/newmca/moment-capsule/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/newmca/moment-capsule/blob/main/LICENSE.md",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/newmca/moment-capsule.git"
+  }
+}

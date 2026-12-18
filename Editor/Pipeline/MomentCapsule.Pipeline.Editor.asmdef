@@ -1,0 +1,24 @@
+{
+    "name": "MomentCapsule.Pipeline.Editor",
+    "rootNamespace": "MomentCapsule.Commands",
+    "references": [
+        "MomentCapsule",
+        "MomentCapsule.Editor",
+        "Unity.Pipeline.Attributes"
+    ],
+    "includePlatforms": ["Editor"],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": ["MOMENT_CAPSULE_HAS_PIPELINE"],
+    "versionDefines": [
+        {
+            "name": "com.unity.pipeline",
+            "expression": "1.0.0",
+            "define": "MOMENT_CAPSULE_HAS_PIPELINE"
+        }
+    ],
+    "noEngineReferences": false
+}

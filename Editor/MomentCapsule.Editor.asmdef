@@ -1,0 +1,16 @@
+{
+    "name": "MomentCapsule.Editor",
+    "rootNamespace": "MomentCapsule.Panel",
+    "references": [
+        "MomentCapsule"
+    ],
+    "includePlatforms": ["Editor"],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
